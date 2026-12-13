@@ -7,6 +7,10 @@ plugins {
   id 'com.enonic.xp.base'
 }
 
+xp {
+  scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 dependencies {
   compileOnly xplibs.api.core
   compileOnly xplibs.api.portal
@@ -53,7 +57,7 @@ node {
 
   // Version of node to download and install (only used if download is true)
   // It will be unpacked in the workDir
-  version = '24.15.0'
+  version = '24.23.0'
 }
 
 tasks.withType( Copy ).configureEach {
