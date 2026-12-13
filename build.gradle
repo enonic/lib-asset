@@ -7,6 +7,10 @@ plugins {
   id 'com.enonic.xp.base'
 }
 
+xp {
+  scriptEngines = ['Nashorn', 'GraalJS']
+}
+
 dependencies {
   compileOnly xplibs.api.core
   compileOnly xplibs.api.portal
