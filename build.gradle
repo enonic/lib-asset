@@ -34,7 +34,7 @@ processResources {
 repositories {
     mavenLocal()
     mavenCentral()
-    xp.enonicRepo('dev')
+    xp.enonicRepo()
 }
 
 jacocoTestReport {
