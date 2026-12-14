@@ -14,7 +14,7 @@
     "@jest/globals": "^30.5.2",
     "@swc/core": "^1.16.22",
     "@types/bun": "^1.4.5",
-    "@typescript-eslint/parser": "^8.74.0",
+    "@typescript-eslint/parser": "^8.75.0",
     "bun": "^1.4.5",
     "concurrently": "^10.1.0",
     "eslint": "^10.16.0",
